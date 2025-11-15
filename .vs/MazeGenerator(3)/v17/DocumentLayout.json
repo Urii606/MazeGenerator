@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\imagesaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\imagesaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\mazesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\mazesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\mazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\mazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\mazedrawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\mazedrawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\imazesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\imazesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\imazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\imazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|d:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0440\u043E\u0431\u043E\u0442\u0430\\mazegenerator(3)\\mazegenerator(3)\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{31E019D5-D7C4-4A5D-9417-A61506BD1A72}|MazeGenerator(3)\\MazeGenerator(3).csproj|solutionrelative:mazegenerator(3)\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageSaver.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\ImageSaver.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\ImageSaver.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\ImageSaver.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\ImageSaver.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T09:00:59.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MazeSolver.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeSolver.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\MazeSolver.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeSolver.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\MazeSolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:54:02.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MazeGenerator.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeGenerator.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\MazeGenerator.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeGenerator.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\MazeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:51:11.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cell.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\Cell.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\Cell.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\Cell.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\Cell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:45:54.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\Maze.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\Maze.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\Maze.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\Maze.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:45:47.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MazeDrawing.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeDrawing.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\MazeDrawing.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MazeDrawing.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\MazeDrawing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:43:47.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMazeSolver.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\IMazeSolver.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\IMazeSolver.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\IMazeSolver.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\IMazeSolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:43:20.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMazeGenerator.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\IMazeGenerator.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\IMazeGenerator.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\IMazeGenerator.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\IMazeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:43:04.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\MainWindow.xaml",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MainWindow.xaml",
+              "RelativeToolTip": "MazeGenerator(3)\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T08:34:15.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MazeGenerator(3)\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\lpnu\\3_sem\\\u043A\u0443\u0440\u0441\u0420\u043E\u0431\u043E\u0442\u0430\\MazeGenerator(3)\\MazeGenerator(3)\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MazeGenerator(3)\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:34:12.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
